@@ -1,1 +1,1 @@
-índice de masa corporal es una aplicación de consola
+calculator.giu es un proyecto de maui
